@@ -1,0 +1,12 @@
+# Aathisivabalan B – Portfolio
+
+> Aathisivabalan B is a student pursuing a B.S. in Data Science at IIT Madras (expected 2028) and a B.Sc. in Computer Science at Sourashtra College (expected 2027). He builds cyber security and machine learning projects and has won hackathon and paper-presentation prizes.
+
+## Main page
+- [Portfolio](https://USERNAME.github.io/): about, projects, awards, FAQ and contact
+
+## Key facts
+- Projects: Parking Slot Management System (Flask, SQLAlchemy); Cyberbullying Prevention Chat Model (NLTK); AI-generated video detector (hackathon, 60% accuracy)
+- Awards: 1st prize hackathon (Anna University Madurai Regional Campus); 1st prize paper presentation (Thiagarajar College of Engineering); 2nd prize (The American College); 3rd prize (Annai Fathima College)
+- Skills: Python, C++, C, Java, SQL, HTML, Flask, NLP basics, ML training, Matplotlib, Git
+- Contact: 24f2008070@ds.study.iitm.ac.in, https://www.linkedin.com/in/aathisivabalanb
